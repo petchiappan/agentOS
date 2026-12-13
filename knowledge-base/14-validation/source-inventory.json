@@ -1,0 +1,685 @@
+{
+  "schema_version": "1.0",
+  "inventory_status": "stage-1-discovery",
+  "source_directory": "./docs",
+  "target_directory": "./knowledge-base",
+  "generated_at": "2026-12-13T11:49:44.053+05:30",
+  "source_scan": {
+    "recursive": true,
+    "supported_extensions": [
+      ".docx",
+      ".png"
+    ],
+    "total_documents": 9,
+    "processed_documents": 9,
+    "skipped_documents": 0,
+    "unsupported_documents": 0,
+    "unreadable_documents": 0,
+    "exact_duplicates": 0,
+    "potential_duplicate_sets": [
+      [
+        "DOC-003",
+        "DOC-004",
+        "DOC-005"
+      ]
+    ],
+    "outdated_documents": [],
+    "incomplete_documents": [
+      "DOC-004"
+    ],
+    "conflicting_documents": []
+  },
+  "documents": [
+    {
+      "id": "DOC-001",
+      "file_name": "Arch1.png",
+      "relative_source_path": "docs/Arch1.png",
+      "title": "AgentOS AI Agent Operating Platform Architecture",
+      "document_type": "architecture-diagram",
+      "format": "PNG",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "primary_domain": "architecture",
+      "application_modules": [
+        "interface-layer",
+        "orchestration-layer",
+        "shared-services",
+        "model-gateway",
+        "retrieval-layer",
+        "evaluation-guardrails",
+        "reliability-plane",
+        "deployment-infrastructure"
+      ],
+      "technologies_referenced": [
+        "LangGraph",
+        "Temporal",
+        "LiteLLM",
+        "Postgres",
+        "PGVector",
+        "MCP",
+        "OpenTelemetry",
+        "Prometheus",
+        "Grafana",
+        "Kubernetes",
+        "Docker",
+        "OPA",
+        "Keycloak"
+      ],
+      "dependencies": [
+        "model-providers",
+        "knowledge-sources",
+        "vector-databases",
+        "object-storage",
+        "external-apis",
+        "CI-CD",
+        "observability-backends"
+      ],
+      "related_documents": [
+        "DOC-002",
+        "DOC-008"
+      ],
+      "content_hash_sha256": "56ec770bb99a9c3d56a2ddc10be75638f9088b007daf9d5f42346a5d61d6e05a",
+      "document_version": null,
+      "document_date": null,
+      "created_date": null,
+      "modified_date": null,
+      "status": "processed-by-visual-review",
+      "classification": "requires-review",
+      "security_flags": [
+        "IAM",
+        "RBAC",
+        "tenant-isolation",
+        "audit-trails",
+        "PII-protection"
+      ],
+      "notes": "Image-only architecture diagram. Text was readable through visual review; no OCR or external package was used."
+    },
+    {
+      "id": "DOC-002",
+      "file_name": "Cost & ROI Projection Model.docx",
+      "relative_source_path": "docs/Cost & ROI Projection Model.docx",
+      "title": "Cost & ROI Projection Model",
+      "document_type": "financial-model",
+      "format": "DOCX",
+      "primary_domain": "business-finance",
+      "application_modules": [
+        "model-gateway",
+        "retrieval",
+        "orchestration",
+        "observability",
+        "operations"
+      ],
+      "technologies_referenced": [
+        "LiteLLM",
+        "Postgres",
+        "PGVector",
+        "Strands",
+        "Kubernetes"
+      ],
+      "dependencies": [
+        "LLM-token-pricing",
+        "compute-infrastructure",
+        "vector-storage",
+        "engineering-effort",
+        "labor-savings"
+      ],
+      "related_documents": [
+        "DOC-003",
+        "DOC-006",
+        "DOC-009"
+      ],
+      "content_hash_sha256": "5fc787fd0ce915b16b1e1e5da29e65173d571c8ed7452a971fc643b44e26403e",
+      "document_version": null,
+      "document_date": null,
+      "created_date": "2026-08-27T04:05:00Z",
+      "modified_date": "2026-08-27T04:05:00Z",
+      "status": "text-extracted",
+      "classification": "requires-review",
+      "security_flags": [],
+      "notes": "Contains estimates and scenarios, not validated financial forecasts."
+    },
+    {
+      "id": "DOC-003",
+      "file_name": "Executive Summary.docx",
+      "relative_source_path": "docs/Executive Summary.docx",
+      "title": "Executive Summary",
+      "document_type": "executive-summary",
+      "format": "DOCX",
+      "primary_domain": "product-strategy",
+      "application_modules": [
+        "agent-builder",
+        "orchestration",
+        "model-gateway",
+        "retrieval",
+        "control-plane",
+        "observability",
+        "security",
+        "deployment"
+      ],
+      "technologies_referenced": [
+        "LangGraph",
+        "LiteLLM",
+        "OpenAI",
+        "Anthropic",
+        "Gemini",
+        "Bedrock",
+        "MCP",
+        "OpenTelemetry",
+        "Kubernetes",
+        "Postgres",
+        "PGVector",
+        "Temporal",
+        "Keycloak",
+        "OPA"
+      ],
+      "dependencies": [
+        "LLM-providers",
+        "enterprise-identity",
+        "vector-database",
+        "tool-integrations",
+        "CI-CD",
+        "observability"
+      ],
+      "related_documents": [
+        "DOC-004",
+        "DOC-005",
+        "DOC-006",
+        "DOC-007",
+        "DOC-009"
+      ],
+      "content_hash_sha256": "7bbad851e6d82e2c5db4c65b47210545696e4ec19600e1eeea300de634b4725b",
+      "document_version": null,
+      "document_date": null,
+      "created_date": "2026-08-27T04:03:00Z",
+      "modified_date": "2026-08-27T04:04:00Z",
+      "status": "text-extracted",
+      "classification": "requires-review",
+      "security_flags": [
+        "GDPR",
+        "SOC2",
+        "PII",
+        "tenant-isolation",
+        "audit",
+        "human-in-the-loop"
+      ],
+      "notes": "Compliance statements are documented aspirations/claims and may require verification."
+    },
+    {
+      "id": "DOC-004",
+      "file_name": "Lean Business Canvas.docx",
+      "relative_source_path": "docs/Lean Business Canvas.docx",
+      "title": "Lean Business Canvas",
+      "document_type": "business-canvas",
+      "format": "DOCX",
+      "primary_domain": "business-strategy",
+      "application_modules": [
+        "admin-console",
+        "agent-builder",
+        "control-plane",
+        "orchestration",
+        "model-gateway",
+        "retrieval",
+        "evaluation",
+        "deployment",
+        "monitoring"
+      ],
+      "technologies_referenced": [
+        "LangGraph",
+        "Temporal",
+        "LiteLLM",
+        "PGVector",
+        "MCP",
+        "Kubernetes",
+        "Prometheus",
+        "Grafana",
+        "Langfuse"
+      ],
+      "dependencies": [
+        "enterprise-go-to-market",
+        "cloud-infrastructure",
+        "model-usage",
+        "tool-integration",
+        "governance"
+      ],
+      "related_documents": [
+        "DOC-002",
+        "DOC-003",
+        "DOC-005",
+        "DOC-006",
+        "DOC-007",
+        "DOC-009"
+      ],
+      "content_hash_sha256": "7d0d94583465bba76dc5c0d38b9dc7a38c97e3c24937637ade7b15b9e141ae09",
+      "document_version": null,
+      "document_date": null,
+      "created_date": "2026-08-27T03:37:00Z",
+      "modified_date": "2026-08-27T03:38:00Z",
+      "status": "text-extracted",
+      "classification": "requires-review",
+      "security_flags": [
+        "GDPR",
+        "SOC2",
+        "guardrails",
+        "audit",
+        "RBAC"
+      ],
+      "notes": "Contains an extensive canvas plus admin and end-user journeys."
+    },
+    {
+      "id": "DOC-005",
+      "file_name": "New Microsoft Word Document.docx",
+      "relative_source_path": "docs/New Microsoft Word Document.docx",
+      "title": "Executive Summary",
+      "document_type": "executive-summary-draft",
+      "format": "DOCX",
+      "primary_domain": "product-strategy",
+      "application_modules": [
+        "control-plane",
+        "runtime-plane",
+        "model-gateway",
+        "retrieval",
+        "tool-integration",
+        "observability",
+        "evaluation",
+        "security"
+      ],
+      "technologies_referenced": [
+        "LangGraph",
+        "LiteLLM",
+        "MCP",
+        "OpenTelemetry",
+        "Langfuse",
+        "Kubernetes",
+        "Postgres",
+        "PGVector",
+        "Temporal",
+        "Keycloak",
+        "OPA"
+      ],
+      "dependencies": [
+        "LLM-providers",
+        "enterprise-identity",
+        "vector-database",
+        "tool-integrations",
+        "CI-CD",
+        "governance"
+      ],
+      "related_documents": [
+        "DOC-003",
+        "DOC-004",
+        "DOC-006",
+        "DOC-007"
+      ],
+      "content_hash_sha256": "42080bc7bb3757a54bacd67fe7b3e836f4b55b701d9c3da68609c32ce36e8e96",
+      "document_version": null,
+      "document_date": null,
+      "created_date": "2026-08-27T09:13:00Z",
+      "modified_date": "2026-08-27T12:20:00Z",
+      "status": "text-extracted",
+      "classification": "requires-review",
+      "security_flags": [
+        "SOC2",
+        "GDPR",
+        "tenant-isolation",
+        "RBAC",
+        "audit"
+      ],
+      "notes": "Generic source file name and content overlap with DOC-003 and DOC-004 indicate a likely alternate or superseding executive summary. Human verification is required."
+    },
+    {
+      "id": "DOC-006",
+      "file_name": "Product Requirement Document (PRD).docx",
+      "relative_source_path": "docs/Product Requirement Document (PRD).docx",
+      "title": "Product Requirement Document",
+      "document_type": "requirements",
+      "format": "DOCX",
+      "primary_domain": "product-requirements",
+      "application_modules": [
+        "agent-definition",
+        "agent-builder",
+        "orchestration",
+        "model-gateway",
+        "tool-integration",
+        "memory",
+        "retrieval",
+        "observability",
+        "monitoring"
+      ],
+      "technologies_referenced": [
+        "LiteLLM",
+        "MCP",
+        "A2A",
+        "LangGraph",
+        "Temporal",
+        "Postgres",
+        "PGVector",
+        "AWS-S3",
+        "OpenTelemetry",
+        "Jaeger",
+        "Zipkin"
+      ],
+      "dependencies": [
+        "configuration-store",
+        "model-providers",
+        "MCP-gateway",
+        "vector-database",
+        "blob-storage",
+        "Temporal",
+        "tracing-backend"
+      ],
+      "related_documents": [
+        "DOC-001",
+        "DOC-003",
+        "DOC-004",
+        "DOC-005",
+        "DOC-007",
+        "DOC-008",
+        "DOC-009"
+      ],
+      "content_hash_sha256": "7a4db52073fd8cd5b9cb7d8d66ac23fa97d82c24f67db0799a5df83da9ed8250",
+      "document_version": null,
+      "document_date": null,
+      "created_date": "2026-08-27T04:07:00Z",
+      "modified_date": "2026-08-27T04:07:00Z",
+      "status": "text-extracted",
+      "classification": "requires-review",
+      "security_flags": [
+        "credentials",
+        "retrieval-access",
+        "tool-access",
+        "audit"
+      ],
+      "notes": "Includes acceptance criteria and explicit retry, timeout, and failure requirements."
+    },
+    {
+      "id": "DOC-007",
+      "file_name": "Security & Compliance Policy.docx",
+      "relative_source_path": "docs/Security & Compliance Policy.docx",
+      "title": "Security & Compliance Policy",
+      "document_type": "security-policy",
+      "format": "DOCX",
+      "primary_domain": "security-compliance",
+      "application_modules": [
+        "authentication",
+        "authorization",
+        "policy-engine",
+        "runtime",
+        "tool-execution",
+        "audit",
+        "observability",
+        "data-protection"
+      ],
+      "technologies_referenced": [
+        "TLS",
+        "JWT",
+        "OIDC",
+        "OPA",
+        "OpenTelemetry",
+        "microVM",
+        "container"
+      ],
+      "dependencies": [
+        "identity-provider",
+        "company-managed-keys",
+        "policy-engine",
+        "audit-storage",
+        "tracing-backend"
+      ],
+      "related_documents": [
+        "DOC-003",
+        "DOC-004",
+        "DOC-005",
+        "DOC-006",
+        "DOC-008",
+        "DOC-009"
+      ],
+      "content_hash_sha256": "e4384dfd3cb370af867418a834adf6a1fda1ca30524a1a2d702cd0926cb6cafb",
+      "document_version": null,
+      "document_date": null,
+      "created_date": "2026-08-27T04:05:00Z",
+      "modified_date": "2026-08-27T04:05:00Z",
+      "status": "text-extracted",
+      "classification": "requires-review",
+      "security_flags": [
+        "GDPR",
+        "SOC2",
+        "PCI",
+        "PII",
+        "prompt-injection",
+        "insecure-output",
+        "human-approval",
+        "audit"
+      ],
+      "notes": "Sensitive policy document requiring restricted handling until an access classification is confirmed."
+    },
+    {
+      "id": "DOC-008",
+      "file_name": "User Journey Map.docx",
+      "relative_source_path": "docs/User Journey Map.docx",
+      "title": "User Journey Map",
+      "document_type": "journey-map",
+      "format": "DOCX",
+      "primary_domain": "user-experience",
+      "application_modules": [
+        "admin-console",
+        "agent-builder",
+        "CI-CD",
+        "API-gateway",
+        "authentication",
+        "agent-runtime",
+        "memory",
+        "retrieval",
+        "tool-integration",
+        "observability"
+      ],
+      "technologies_referenced": [
+        "Git",
+        "CI-CD",
+        "Strands",
+        "Kubernetes",
+        "Cognito",
+        "OAuth",
+        "LiteLLM",
+        "MCP",
+        "PostgreSQL",
+        "vector-embeddings",
+        "S3"
+      ],
+      "dependencies": [
+        "identity-provider",
+        "CI-CD",
+        "agent-runtime",
+        "model-gateway",
+        "memory-store",
+        "tool-services",
+        "trace-store"
+      ],
+      "related_documents": [
+        "DOC-001",
+        "DOC-004",
+        "DOC-006",
+        "DOC-007",
+        "DOC-009"
+      ],
+      "content_hash_sha256": "a8d1afc767b482dabbb0a1d41c39e959d479512461db060dff3840c096cdd6fb",
+      "document_version": null,
+      "document_date": null,
+      "created_date": "2026-08-27T04:04:00Z",
+      "modified_date": "2026-08-27T04:04:00Z",
+      "status": "text-extracted",
+      "classification": "requires-review",
+      "security_flags": [
+        "authentication",
+        "RBAC",
+        "audit",
+        "user-data",
+        "tool-access"
+      ],
+      "notes": "Describes admin and end-user flows with authentication, routing, tool invocation, and logging."
+    },
+    {
+      "id": "DOC-009",
+      "file_name": "User-request-arch-version.png",
+      "relative_source_path": "docs/User-request-arch-version.png",
+      "title": "AgentOS End-to-End Architecture and Request Flow",
+      "document_type": "architecture-diagram",
+      "format": "PNG",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "primary_domain": "architecture",
+      "application_modules": [
+        "admin-lifecycle",
+        "request-router",
+        "orchestration-runtime",
+        "context-manager",
+        "shared-services",
+        "model-gateway",
+        "retrieval-knowledge",
+        "tool-integration",
+        "reliability-trust",
+        "observability",
+        "deployment-infrastructure"
+      ],
+      "technologies_referenced": [
+        "LangGraph",
+        "Temporal",
+        "LiteLLM",
+        "MCP",
+        "A2A",
+        "Postgres",
+        "PGVector",
+        "S3",
+        "OpenTelemetry",
+        "Prometheus",
+        "Grafana",
+        "Kubernetes",
+        "OPA",
+        "Keycloak"
+      ],
+      "dependencies": [
+        "model-provider",
+        "knowledge-store",
+        "external-APIs",
+        "database",
+        "identity-provider",
+        "CI-CD",
+        "backup-storage"
+      ],
+      "related_documents": [
+        "DOC-001",
+        "DOC-003",
+        "DOC-004",
+        "DOC-005",
+        "DOC-006",
+        "DOC-007",
+        "DOC-008"
+      ],
+      "content_hash_sha256": "f23a2bf04f2dc36950f493904a3fc3c2dfad4afbd5455e3967c3d8d4a4df5376",
+      "document_version": null,
+      "document_date": null,
+      "created_date": null,
+      "modified_date": null,
+      "status": "processed-by-visual-review",
+      "classification": "requires-review",
+      "security_flags": [
+        "IAM",
+        "RBAC",
+        "tenant-isolation",
+        "audit",
+        "PII",
+        "human-in-the-loop"
+      ],
+      "notes": "Image-only end-to-end architecture and request-flow diagram. Text was readable through visual review; no OCR or external package was used."
+    }
+  ],
+  "document_category_summary": {
+    "executive-and-strategy": [
+      "DOC-003",
+      "DOC-004",
+      "DOC-005"
+    ],
+    "requirements": [
+      "DOC-006"
+    ],
+    "security-compliance": [
+      "DOC-007"
+    ],
+    "finance-roi": [
+      "DOC-002"
+    ],
+    "journey-and-operations": [
+      "DOC-008"
+    ],
+    "architecture-diagrams": [
+      "DOC-001",
+      "DOC-009"
+    ]
+  },
+  "security_concern_summary": [
+    "No credentials, API keys, passwords, tokens, or private keys were identified in the inspected text.",
+    "Identity and access terminology includes JWT, OIDC, OAuth, Cognito, Keycloak, IAM, RBAC, and scoped credentials.",
+    "The source set contains PII handling, tenant isolation, audit logging, encryption, regional data-residence, and content-safety requirements.",
+    "SOC2, GDPR, and PCI references are policy claims or aspirations and do not by themselves establish certification or compliance.",
+    "The Security & Compliance Policy should receive restricted handling until a confirmed access classification exists."
+  ],
+  "potential_issues": [
+    {
+      "type": "potential-duplicate-or-revision",
+      "documents": [
+        "DOC-003",
+        "DOC-004",
+        "DOC-005"
+      ],
+      "finding": "Overlapping executive/business content exists across the Executive Summary, Lean Business Canvas, and the generically named New Microsoft Word Document.",
+      "resolution": "Human review required before determining whether one document supersedes another."
+    },
+    {
+      "type": "generic-or-incomplete-name",
+      "documents": [
+        "DOC-005"
+      ],
+      "finding": "The source file name is generic and not descriptive of the contained executive summary.",
+      "resolution": "Preserve the original name and mark the issue during knowledge extraction."
+    },
+    {
+      "type": "scale-dependent-cost-ranges",
+      "documents": [
+        "DOC-002",
+        "DOC-003",
+        "DOC-004"
+      ],
+      "finding": "Different POC and scale cost estimates appear in multiple documents.",
+      "resolution": "Preserve each estimate with its stated scenario rather than silently normalizing it."
+    }
+  ],
+  "proposed_directory_structure": [
+    "knowledge-base/00-governance/",
+    "knowledge-base/01-application/",
+    "knowledge-base/02-architecture/",
+    "knowledge-base/03-business-domain/",
+    "knowledge-base/04-modules/",
+    "knowledge-base/05-data/",
+    "knowledge-base/06-api-integrations/",
+    "knowledge-base/07-security/",
+    "knowledge-base/08-development/",
+    "knowledge-base/09-infrastructure/",
+    "knowledge-base/10-testing/",
+    "knowledge-base/11-operations/",
+    "knowledge-base/12-relationships/",
+    "knowledge-base/13-retrieval/",
+    "knowledge-base/14-validation/"
+  ],
+  "stage_1_decisions": [
+    "The 7 DOCX and 2 PNG files are all supported and locally readable.",
+    "No original documentation was modified.",
+    "No embedded commands or scripts were executed.",
+    "No external services or package installations were used.",
+    "No compliance claim is to be treated as verified certification.",
+    "Any substantive knowledge will retain source provenance and distinguish documented facts from estimates or recommendations.",
+    "Stage 2 should not begin until Stage 1 is approved."
+  ]
+}

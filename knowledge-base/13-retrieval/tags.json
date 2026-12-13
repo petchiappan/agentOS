@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0",
+  "tags": {
+    "A2A": [
+      "KB-INT-001",
+      "KB-MOD-004"
+    ],
+    "CI-CD": [
+      "KB-INF-002",
+      "KB-INF-003"
+    ],
+    "GDPR": [
+      "KB-SEC-004"
+    ],
+    "GraphQL": [
+      "KB-API-001"
+    ],
+    "I/O-validation": [
+      "KB-SEC-003"
+    ],
+    "IAM": [
+      "KB-SEC-002"
+    ],
+    "JSON": [
+      "KB-VAL-004"
+    ],
+    "JWT": [
+      "KB-SEC-001"
+    ],
+    "Kubernetes": [
+      "KB-INF-001",
+      "KB-INF-002"
+    ],
+    "LangGraph": [
+      "KB-MOD-001"
+    ],
+    "LiteLLM": [
+      "KB-INT-001",
+      "KB-MOD-002"
+    ],
+    "MCP": [
+      "KB-API-001",
+      "KB-INT-001",
+      "KB-MOD-004"
+    ],
+    "Markdown": [
+      "KB-VAL-004"
+    ],
+    "OAuth": [
+      "KB-SEC-001"
+    ],
+    "OIDC": [
+      "KB-SEC-001"
+    ],
+    "PCI": [
+      "KB-SEC-004"
+    ],
+    "PII": [
+      "KB-DATA-003",
+      "KB-SEC-003"
+    ],
+    "RAG": [
+      "KB-MOD-003"
+    ],
+    "RBAC": [
+      "KB-SEC-002"
+    ],
+    "REST": [
+      "KB-API-001",
+      "KB-INT-001",
+      "KB-MOD-004"
+    ],
+    "ROI": [
+      "KB-BUS-005"
+    ],
+    "SOC2": [
+      "KB-SEC-004"
+    ],
+    "Temporal": [
+      "KB-MOD-001"
+    ],
+    "acceptance": [
+      "KB-TST-002"
+    ],
+    "actors": [
+      "KB-APP-004"
+    ],
+    "adr": [
+      "KB-ARCH-004"
+    ],
+    "agent": [
+      "KB-BUS-001"
+    ],
+    "agentos": [
+      "KB-APP-001"
+    ],
+    "ambiguity": [
+      "KB-VAL-003"
+    ],
+    "api": [
+      "KB-API-001"
+    ],
+    "application": [
+      "KB-APP-001"
+    ],
+    "architecture": [
+      "KB-ARCH-001",
+      "KB-REL-001"
+    ],
+    "audit": [
+      "KB-OPS-002"
+    ],
+    "authentication": [
+      "KB-SEC-001"
+    ],
+    "authorization": [
+      "KB-SEC-002"
+    ],
+    "backup": [
+      "KB-OPS-003"
+    ],
+    "business-rules": [
+      "KB-BUS-002"
+    ],
+    "change-report": [
+      "KB-VAL-006"
+    ],
+    "classification": [
+      "KB-GOV-001"
+    ],
+    "coding": [
+      "KB-DEV-001"
+    ],
+    "compliance": [
+      "KB-BUS-004"
+    ],
+    "components": [
+      "KB-APP-003",
+      "KB-ARCH-002"
+    ],
+    "configuration": [
+      "KB-DATA-001"
+    ],
+    "conflicts": [
+      "KB-VAL-003"
+    ],
+    "constraints": [
+      "KB-BUS-004"
+    ],
+    "control-plane": [
+      "KB-APP-003",
+      "KB-ARCH-001"
+    ],
+    "cost": [
+      "KB-BUS-005",
+      "KB-MOD-002"
+    ],
+    "coverage": [
+      "KB-VAL-001"
+    ],
+    "data-dictionary": [
+      "KB-DATA-002"
+    ],
+    "data-flow": [
+      "KB-ARCH-003"
+    ],
+    "data-governance": [
+      "KB-DATA-003"
+    ],
+    "data-model": [
+      "KB-DATA-001"
+    ],
+    "decisions": [
+      "KB-ARCH-004"
+    ],
+    "dependencies": [
+      "KB-DEV-002",
+      "KB-INT-002",
+      "KB-REL-001"
+    ],
+    "deployment": [
+      "KB-INF-002"
+    ],
+    "deterministic": [
+      "KB-DEV-001"
+    ],
+    "embeddings": [
+      "KB-MOD-003"
+    ],
+    "encryption": [
+      "KB-DATA-003"
+    ],
+    "environments": [
+      "KB-INF-001"
+    ],
+    "error-handling": [
+      "KB-DEV-003"
+    ],
+    "evaluation": [
+      "KB-TST-001",
+      "KB-TST-003"
+    ],
+    "external-systems": [
+      "KB-APP-004",
+      "KB-INT-002"
+    ],
+    "failures": [
+      "KB-OPS-002"
+    ],
+    "fallback": [
+      "KB-DEV-003"
+    ],
+    "fields": [
+      "KB-DATA-002"
+    ],
+    "financial-model": [
+      "KB-BUS-005"
+    ],
+    "frameworks": [
+      "KB-APP-002",
+      "KB-DEV-002"
+    ],
+    "gaps": [
+      "KB-VAL-002"
+    ],
+    "glossary": [
+      "KB-BUS-001"
+    ],
+    "governance": [
+      "KB-GOV-001",
+      "KB-GOV-003"
+    ],
+    "guardrails": [
+      "KB-BUS-002",
+      "KB-SEC-003"
+    ],
+    "hashes": [
+      "KB-GOV-002",
+      "KB-VAL-004"
+    ],
+    "incremental": [
+      "KB-GOV-002",
+      "KB-VAL-005",
+      "KB-VAL-006"
+    ],
+    "infrastructure": [
+      "KB-APP-002"
+    ],
+    "integrations": [
+      "KB-INT-002"
+    ],
+    "journeys": [
+      "KB-BUS-003"
+    ],
+    "knowledge-base": [
+      "KB-VAL-001"
+    ],
+    "knowledge-map": [
+      "KB-REL-002"
+    ],
+    "knowledge-standard": [
+      "KB-GOV-003"
+    ],
+    "logs": [
+      "KB-OPS-001"
+    ],
+    "maintenance": [
+      "KB-GOV-002",
+      "KB-VAL-005"
+    ],
+    "memory": [
+      "KB-DATA-001",
+      "KB-MOD-003"
+    ],
+    "metrics": [
+      "KB-OPS-001"
+    ],
+    "missing-knowledge": [
+      "KB-VAL-002"
+    ],
+    "model-routing": [
+      "KB-MOD-002"
+    ],
+    "modules": [
+      "KB-APP-003"
+    ],
+    "monitoring": [
+      "KB-OPS-001"
+    ],
+    "navigation": [
+      "KB-REL-002"
+    ],
+    "open-questions": [
+      "KB-VAL-002"
+    ],
+    "operations": [
+      "KB-OPS-003"
+    ],
+    "overview": [
+      "KB-APP-001"
+    ],
+    "packages": [
+      "KB-DEV-002"
+    ],
+    "packaging": [
+      "KB-INF-003"
+    ],
+    "privacy": [
+      "KB-SEC-004"
+    ],
+    "private-cloud": [
+      "KB-INF-001"
+    ],
+    "prompt-injection": [
+      "KB-SEC-003"
+    ],
+    "provenance": [
+      "KB-GOV-001",
+      "KB-GOV-003"
+    ],
+    "providers": [
+      "KB-MOD-002"
+    ],
+    "quality": [
+      "KB-TST-001"
+    ],
+    "quality-gate": [
+      "KB-TST-003"
+    ],
+    "re-act": [
+      "KB-ARCH-003"
+    ],
+    "recovery": [
+      "KB-OPS-003"
+    ],
+    "regression": [
+      "KB-TST-001"
+    ],
+    "relationships": [
+      "KB-REL-001",
+      "KB-REL-002"
+    ],
+    "release": [
+      "KB-TST-003"
+    ],
+    "request-flow": [
+      "KB-ARCH-003"
+    ],
+    "requirements": [
+      "KB-BUS-002"
+    ],
+    "responsibilities": [
+      "KB-ARCH-002"
+    ],
+    "retention": [
+      "KB-DATA-003"
+    ],
+    "retries": [
+      "KB-DEV-003"
+    ],
+    "retrieval": [
+      "KB-ARCH-001"
+    ],
+    "risk": [
+      "KB-BUS-004"
+    ],
+    "rollback": [
+      "KB-INF-002",
+      "KB-OPS-003"
+    ],
+    "runtime": [
+      "KB-MOD-001"
+    ],
+    "runtime-plane": [
+      "KB-ARCH-001"
+    ],
+    "schemas": [
+      "KB-DEV-001"
+    ],
+    "security": [
+      "KB-INF-003",
+      "KB-TST-002"
+    ],
+    "services": [
+      "KB-ARCH-002"
+    ],
+    "source-hash": [
+      "KB-VAL-005"
+    ],
+    "source-review": [
+      "KB-VAL-003"
+    ],
+    "sources": [
+      "KB-VAL-001"
+    ],
+    "staging": [
+      "KB-INF-001"
+    ],
+    "stale": [
+      "KB-GOV-002",
+      "KB-VAL-005",
+      "KB-VAL-006"
+    ],
+    "state-transitions": [
+      "KB-BUS-003"
+    ],
+    "system-context": [
+      "KB-APP-004"
+    ],
+    "technology-stack": [
+      "KB-APP-002"
+    ],
+    "telemetry": [
+      "KB-DATA-002"
+    ],
+    "tenant-isolation": [
+      "KB-SEC-002"
+    ],
+    "terminology": [
+      "KB-BUS-001"
+    ],
+    "test-scenarios": [
+      "KB-TST-002"
+    ],
+    "testing": [
+      "KB-TST-001"
+    ],
+    "tests": [
+      "KB-INF-003"
+    ],
+    "timeout": [
+      "KB-DEV-003"
+    ],
+    "tools": [
+      "KB-MOD-004"
+    ],
+    "traces": [
+      "KB-OPS-002"
+    ],
+    "tracing": [
+      "KB-ARCH-003",
+      "KB-OPS-001"
+    ],
+    "tradeoffs": [
+      "KB-ARCH-004"
+    ],
+    "troubleshooting": [
+      "KB-OPS-002"
+    ],
+    "validation": [
+      "KB-VAL-004"
+    ],
+    "vector-search": [
+      "KB-MOD-003"
+    ],
+    "versioning": [
+      "KB-DEV-001"
+    ],
+    "workflow": [
+      "KB-MOD-001"
+    ],
+    "workflows": [
+      "KB-BUS-003"
+    ]
+  }
+}

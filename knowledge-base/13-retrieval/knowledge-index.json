@@ -1,0 +1,1500 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "knowledge_id": "KB-API-001",
+      "title": "AgentOS API Catalog",
+      "description": "Documented interfaces and request flows; detailed OpenAPI schemas are not supplied.",
+      "file_path": "06-api-integrations/api-catalog.md",
+      "category": "api-integrations",
+      "tags": [
+        "api",
+        "REST",
+        "GraphQL",
+        "MCP"
+      ],
+      "entities": [
+        "Agent API",
+        "Model Gateway",
+        "MCP Tool",
+        "Agent-to-Agent Gateway"
+      ],
+      "related_knowledge": [
+        "KB-INT-001",
+        "KB-SEC-002"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "2bb0ed2ebd4dc5edad2161404c63c94db44ab2be3cf89295ea6949662d1c3b25"
+    },
+    {
+      "knowledge_id": "KB-APP-001",
+      "title": "AgentOS Application Overview",
+      "description": "Purpose, solution, target users, and value proposition for AgentOS.",
+      "file_path": "01-application/application-overview.md",
+      "category": "application",
+      "tags": [
+        "agentos",
+        "application",
+        "overview"
+      ],
+      "entities": [
+        "AgentOS",
+        "Agent",
+        "Workflow",
+        "Control Plane"
+      ],
+      "related_knowledge": [
+        "KB-APP-002",
+        "KB-APP-003",
+        "KB-ARCH-001"
+      ],
+      "source_references": [
+        "docs/Executive Summary.docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/New Microsoft Word Document.docx",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "5c48284721f28d513a9151472e505f52b168146d661c6f1917ac6fb03e5b2d43"
+    },
+    {
+      "knowledge_id": "KB-APP-002",
+      "title": "AgentOS Technology Stack",
+      "description": "Documented frameworks, runtimes, data stores, infrastructure, and integrations.",
+      "file_path": "01-application/technology-stack.md",
+      "category": "application",
+      "tags": [
+        "technology-stack",
+        "frameworks",
+        "infrastructure"
+      ],
+      "entities": [
+        "LangGraph",
+        "Temporal",
+        "LiteLLM",
+        "Postgres",
+        "PGVector",
+        "MCP",
+        "OpenTelemetry",
+        "Kubernetes"
+      ],
+      "related_knowledge": [
+        "KB-APP-001",
+        "KB-ARCH-001",
+        "KB-INF-001"
+      ],
+      "source_references": [
+        "docs/Executive Summary.docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "f6e1fbdc0238e5c33e7454efa72a850d678f10dbc9e24806a25f5f6d17240c46"
+    },
+    {
+      "knowledge_id": "KB-APP-003",
+      "title": "AgentOS Application Modules",
+      "description": "Major control-plane, runtime, gateway, retrieval, security, evaluation, and infrastructure modules.",
+      "file_path": "01-application/modules.md",
+      "category": "application",
+      "tags": [
+        "modules",
+        "components",
+        "control-plane"
+      ],
+      "entities": [
+        "Agent Registry",
+        "Workflow Engine",
+        "Agent Runtime",
+        "Model Gateway",
+        "Retrieval Engine",
+        "Tool Executor",
+        "Policy Engine",
+        "Evaluation Service"
+      ],
+      "related_knowledge": [
+        "KB-ARCH-002",
+        "KB-APP-001"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "a780fb4effd4d05e562f3736fb273fb95c6a7931a314e4b0b23252b16056bd43"
+    },
+    {
+      "knowledge_id": "KB-APP-004",
+      "title": "AgentOS System Context",
+      "description": "Actors, external systems, boundaries, and interactions for AgentOS.",
+      "file_path": "01-application/system-context.md",
+      "category": "application",
+      "tags": [
+        "system-context",
+        "actors",
+        "external-systems"
+      ],
+      "entities": [
+        "Platform Admin",
+        "Agent Developer",
+        "End User",
+        "LLM Provider",
+        "MCP Tool",
+        "Enterprise Database"
+      ],
+      "related_knowledge": [
+        "KB-APP-003",
+        "KB-ARCH-001",
+        "KB-INT-001"
+      ],
+      "source_references": [
+        "docs/User Journey Map.docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/User-request-arch-version.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "12867751ff647b2770082dffff5f77c8747e6c4dc3a8e2b0c4896c9dd84aa8dd"
+    },
+    {
+      "knowledge_id": "KB-ARCH-001",
+      "title": "AgentOS System Architecture",
+      "description": "Logical architecture, system planes, boundaries, and request flow.",
+      "file_path": "02-architecture/system-architecture.md",
+      "category": "architecture",
+      "tags": [
+        "architecture",
+        "control-plane",
+        "runtime-plane",
+        "retrieval"
+      ],
+      "entities": [
+        "Interface Layer",
+        "Control Plane",
+        "Runtime Plane",
+        "Model Gateway",
+        "Retrieval Layer",
+        "Reliability Plane"
+      ],
+      "related_knowledge": [
+        "KB-ARCH-002",
+        "KB-ARCH-003",
+        "KB-ARCH-004"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Executive Summary.docx",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "943ace722509f75ba3b7010b50863f287506587a9bd35ce7bd6e749fa0b812e9"
+    },
+    {
+      "knowledge_id": "KB-ARCH-002",
+      "title": "AgentOS Component Architecture",
+      "description": "Component responsibilities and documented dependencies.",
+      "file_path": "02-architecture/component-architecture.md",
+      "category": "architecture",
+      "tags": [
+        "components",
+        "services",
+        "responsibilities"
+      ],
+      "entities": [
+        "Agent Registry",
+        "Workflow Engine",
+        "Context Manager",
+        "Tool Executor",
+        "Policy Engine",
+        "Model Gateway"
+      ],
+      "related_knowledge": [
+        "KB-ARCH-001",
+        "KB-APP-003"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "74d686bacc7f8d8f15fe49e022abdb41a9d13992f4d27ca160fe8962389ac13f"
+    },
+    {
+      "knowledge_id": "KB-ARCH-003",
+      "title": "AgentOS Data and Request Flow",
+      "description": "End-to-end request, retrieval, execution, response, and observability flow.",
+      "file_path": "02-architecture/data-flow.md",
+      "category": "architecture",
+      "tags": [
+        "data-flow",
+        "request-flow",
+        "re-act",
+        "tracing"
+      ],
+      "entities": [
+        "Request",
+        "Agent Runtime",
+        "Context Manager",
+        "Model Gateway",
+        "Tool",
+        "Trace"
+      ],
+      "related_knowledge": [
+        "KB-WORK-001",
+        "KB-SEC-001",
+        "KB-OPS-001"
+      ],
+      "source_references": [
+        "docs/User Journey Map.docx",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "a86e6e41382f8016a35308126ed7d68df945217d466fe8c1b8f49f73b66864ec"
+    },
+    {
+      "knowledge_id": "KB-ARCH-004",
+      "title": "AgentOS Architectural Decisions",
+      "description": "Documented design choices, rationale, constraints, and unresolved tradeoffs.",
+      "file_path": "02-architecture/architectural-decisions.md",
+      "category": "architecture",
+      "tags": [
+        "adr",
+        "decisions",
+        "tradeoffs"
+      ],
+      "entities": [
+        "AgentOS",
+        "Control Plane",
+        "LiteLLM",
+        "MCP",
+        "Temporal",
+        "OpenTelemetry"
+      ],
+      "related_knowledge": [
+        "KB-ARCH-001",
+        "KB-APP-002"
+      ],
+      "source_references": [
+        "docs/Executive Summary.docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/New Microsoft Word Document.docx",
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "f1fbc6b70dc9b15ede039a1f030706b9c25e97548b34b0922efa454407f73feb"
+    },
+    {
+      "knowledge_id": "KB-BUS-001",
+      "title": "AgentOS Domain Glossary",
+      "description": "Consistent terminology for AgentOS application, architecture, and operations.",
+      "file_path": "03-business-domain/domain-glossary.md",
+      "category": "business-domain",
+      "tags": [
+        "glossary",
+        "terminology",
+        "agent"
+      ],
+      "entities": [
+        "Agent",
+        "Skill",
+        "Tool",
+        "Memory",
+        "Guardrail",
+        "Trace"
+      ],
+      "related_knowledge": [
+        "KB-APP-001",
+        "KB-BUS-002"
+      ],
+      "source_references": [
+        "docs/Executive Summary.docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx"
+      ],
+      "classification": "unclassified",
+      "content_hash": "abba910c02502d34ab24b8b8ef771f85d333afd59c353722d7318368598784ee"
+    },
+    {
+      "knowledge_id": "KB-BUS-002",
+      "title": "AgentOS Business Rules",
+      "description": "Mandatory and recommended business constraints expressed by the source documents.",
+      "file_path": "03-business-domain/business-rules.md",
+      "category": "business-domain",
+      "tags": [
+        "business-rules",
+        "requirements",
+        "guardrails"
+      ],
+      "entities": [
+        "Agent",
+        "Tool",
+        "User",
+        "Human Reviewer",
+        "Policy Engine"
+      ],
+      "related_knowledge": [
+        "KB-SEC-001",
+        "KB-SEC-002",
+        "KB-REQ-001"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/Security & Compliance Policy.docx",
+        "docs/User Journey Map.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "4443ee177970a1613c3c992362210b46b5269a3a0cf2eab5f23729f0edf5044a"
+    },
+    {
+      "knowledge_id": "KB-BUS-003",
+      "title": "AgentOS Business Workflows",
+      "description": "Admin and end-user workflows and their state transitions.",
+      "file_path": "03-business-domain/workflows.md",
+      "category": "business-domain",
+      "tags": [
+        "workflows",
+        "journeys",
+        "state-transitions"
+      ],
+      "entities": [
+        "Admin",
+        "Agent",
+        "End User",
+        "Workflow",
+        "Human Reviewer"
+      ],
+      "related_knowledge": [
+        "KB-ARCH-003",
+        "KB-BUS-002",
+        "KB-SEC-002"
+      ],
+      "source_references": [
+        "docs/User Journey Map.docx",
+        "docs/Lean Business Canvas.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "3f66661ca6d6fee16007cd7625fd9c95e0b738ab0cf5ad466a9829b663a97970"
+    },
+    {
+      "knowledge_id": "KB-BUS-004",
+      "title": "AgentOS Business Constraints",
+      "description": "Financial, regulatory, technical, and operational constraints documented by the sources.",
+      "file_path": "03-business-domain/constraints.md",
+      "category": "business-domain",
+      "tags": [
+        "constraints",
+        "risk",
+        "compliance"
+      ],
+      "entities": [
+        "AgentOS",
+        "Enterprise Data",
+        "Model Provider",
+        "Customer"
+      ],
+      "related_knowledge": [
+        "KB-BUS-002",
+        "KB-SEC-007"
+      ],
+      "source_references": [
+        "docs/Lean Business Canvas.docx",
+        "docs/Cost & ROI Projection Model.docx",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "d6947cf5cde17b786e1928b64d39716e1923915e9c39ea4d1dd39fdfc8541f12"
+    },
+    {
+      "knowledge_id": "KB-BUS-005",
+      "title": "AgentOS Cost and ROI Model",
+      "description": "Documented cost categories, ROI scenarios, and scale assumptions.",
+      "file_path": "03-business-domain/cost-and-roi.md",
+      "category": "business-domain",
+      "tags": [
+        "cost",
+        "ROI",
+        "financial-model"
+      ],
+      "entities": [
+        "AgentOS",
+        "LLM Token",
+        "Compute",
+        "Human Labor",
+        "Vector Store"
+      ],
+      "related_knowledge": [
+        "KB-BUS-004"
+      ],
+      "source_references": [
+        "docs/Cost & ROI Projection Model.docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/Executive Summary.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "37572787913ff26459ba3ddb145cab8f634cb04a56b3bd05358841cdc1db0f56"
+    },
+    {
+      "knowledge_id": "KB-DATA-001",
+      "title": "AgentOS Data Model",
+      "description": "Known persisted concepts and stores; detailed physical schemas are not supplied.",
+      "file_path": "05-data/data-model.md",
+      "category": "data",
+      "tags": [
+        "data-model",
+        "memory",
+        "configuration"
+      ],
+      "entities": [
+        "Agent Spec",
+        "Session",
+        "Memory",
+        "Trace",
+        "Policy",
+        "Evaluation"
+      ],
+      "related_knowledge": [
+        "KB-DATA-002",
+        "KB-DATA-003"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "b2a7bab10e620def9698348363b909e484533c6c033904eb3579194fca716a60"
+    },
+    {
+      "knowledge_id": "KB-DATA-002",
+      "title": "AgentOS Data Dictionary",
+      "description": "Documented fields and record concepts without inventing an implementation schema.",
+      "file_path": "05-data/data-dictionary.md",
+      "category": "data",
+      "tags": [
+        "data-dictionary",
+        "fields",
+        "telemetry"
+      ],
+      "entities": [
+        "Agent Spec",
+        "Trace",
+        "Metric",
+        "Evaluation"
+      ],
+      "related_knowledge": [
+        "KB-DATA-001"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "a6fd5221a82adb60de29ada6205e7316d296021e153c97ae0ab1ff6c1b243e49"
+    },
+    {
+      "knowledge_id": "KB-DATA-003",
+      "title": "AgentOS Data Governance",
+      "description": "Data protection, retention gaps, regional constraints, and PII handling.",
+      "file_path": "05-data/data-governance.md",
+      "category": "data",
+      "tags": [
+        "data-governance",
+        "PII",
+        "encryption",
+        "retention"
+      ],
+      "entities": [
+        "Customer Data",
+        "PII",
+        "Audit Log",
+        "Memory Store"
+      ],
+      "related_knowledge": [
+        "KB-SEC-001",
+        "KB-SEC-007"
+      ],
+      "source_references": [
+        "docs/Security & Compliance Policy.docx",
+        "docs/Executive Summary.docx",
+        "docs/Lean Business Canvas.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "56a5343ea8c48d34525ff3f77b21c13aae3e478f66746cc9817bf4c9c8f0a99e"
+    },
+    {
+      "knowledge_id": "KB-DEV-001",
+      "title": "AgentOS Coding Standards",
+      "description": "Coding guidance supported by the source set; detailed language standards are not supplied.",
+      "file_path": "08-development/coding-standards.md",
+      "category": "development",
+      "tags": [
+        "coding",
+        "schemas",
+        "versioning",
+        "deterministic"
+      ],
+      "entities": [
+        "Agent Specification",
+        "JSON Schema",
+        "Workflow"
+      ],
+      "related_knowledge": [
+        "KB-DEV-002",
+        "KB-DEV-003"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "d79f6cf70395dc6641ea6763ffc5bd89488292ef55529f12d4c41826adeeca30"
+    },
+    {
+      "knowledge_id": "KB-DEV-002",
+      "title": "AgentOS Documented Dependencies",
+      "description": "Framework, infrastructure, and integration dependencies documented in sources.",
+      "file_path": "08-development/dependencies.md",
+      "category": "development",
+      "tags": [
+        "dependencies",
+        "packages",
+        "frameworks"
+      ],
+      "entities": [
+        "LangGraph",
+        "Temporal",
+        "LiteLLM",
+        "MCP",
+        "OpenTelemetry"
+      ],
+      "related_knowledge": [
+        "KB-APP-002",
+        "KB-DEV-001"
+      ],
+      "source_references": [
+        "docs/Executive Summary.docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "208b6e58c6dff64f1c655176f616261c27f69136b423b84a6849f1362b3b392d"
+    },
+    {
+      "knowledge_id": "KB-DEV-003",
+      "title": "AgentOS Error Handling",
+      "description": "Retry, timeout, fallback, memory, and tool failure behavior.",
+      "file_path": "08-development/error-handling.md",
+      "category": "development",
+      "tags": [
+        "error-handling",
+        "retries",
+        "fallback",
+        "timeout"
+      ],
+      "entities": [
+        "Agent Runtime",
+        "Tool",
+        "Memory Store",
+        "Human Reviewer"
+      ],
+      "related_knowledge": [
+        "KB-BUS-002",
+        "KB-OPS-002"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "c7cdb5c8916723cb49098860f51ac194bde443083e9cf0a50bbed79f4d1598e5"
+    },
+    {
+      "knowledge_id": "KB-GOV-001",
+      "title": "Knowledge Classification Standard",
+      "description": "Standard for source confidence, knowledge types, security classification, and claim handling.",
+      "file_path": "00-governance/knowledge-classification.md",
+      "category": "governance",
+      "tags": [
+        "governance",
+        "classification",
+        "provenance"
+      ],
+      "entities": [
+        "Knowledge Record",
+        "Source Document",
+        "Relationship"
+      ],
+      "related_knowledge": [
+        "KB-GOV-002"
+      ],
+      "source_references": [
+        "docs/Security & Compliance Policy.docx",
+        "docs/Lean Business Canvas.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "84d9c6d746deb4878cb5fd4578728c23117897ffb6b118dada7e44cd88209f37"
+    },
+    {
+      "knowledge_id": "KB-GOV-002",
+      "title": "Knowledge Base Maintenance Policy",
+      "description": "Incremental source change handling and knowledge lifecycle policy.",
+      "file_path": "00-governance/maintenance-policy.md",
+      "category": "governance",
+      "tags": [
+        "maintenance",
+        "incremental",
+        "hashes",
+        "stale"
+      ],
+      "entities": [
+        "Source Document",
+        "Knowledge Record",
+        "Relationship"
+      ],
+      "related_knowledge": [
+        "KB-GOV-001"
+      ],
+      "source_references": [],
+      "classification": "unclassified",
+      "content_hash": "d9162569bc74060cc42868a6080e51b298d661881f3b9fb592edbe31a8bb7dee"
+    },
+    {
+      "knowledge_id": "KB-GOV-003",
+      "title": "Knowledge Document Standard",
+      "description": "Required front matter, knowledge types, and claim-handling standard.",
+      "file_path": "00-governance/knowledge-standard.md",
+      "category": "governance",
+      "tags": [
+        "governance",
+        "knowledge-standard",
+        "provenance"
+      ],
+      "entities": [
+        "Knowledge Record",
+        "Source Document"
+      ],
+      "related_knowledge": [
+        "KB-GOV-001"
+      ],
+      "source_references": [],
+      "classification": "unclassified",
+      "content_hash": "c82424e269136b5884aed8b3ef1481b35ed34c9bae344a89ef6c67bec38d0d57"
+    },
+    {
+      "knowledge_id": "KB-INF-001",
+      "title": "AgentOS Environments",
+      "description": "Documented development, staging, production, cloud, private, and on-prem deployment concepts.",
+      "file_path": "09-infrastructure/environments.md",
+      "category": "infrastructure",
+      "tags": [
+        "environments",
+        "Kubernetes",
+        "staging",
+        "private-cloud"
+      ],
+      "entities": [
+        "Development",
+        "Staging",
+        "Production",
+        "Kubernetes Cluster"
+      ],
+      "related_knowledge": [
+        "KB-INF-002",
+        "KB-INF-003"
+      ],
+      "source_references": [
+        "docs/Lean Business Canvas.docx",
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "3658b49392ac96208875626e4bc2896766532affd92d4e4d0f61a1a2de47fb7d"
+    },
+    {
+      "knowledge_id": "KB-INF-002",
+      "title": "AgentOS Deployment",
+      "description": "CI/CD-oriented build, test, package, deploy, and rollback workflow.",
+      "file_path": "09-infrastructure/deployment.md",
+      "category": "infrastructure",
+      "tags": [
+        "deployment",
+        "CI-CD",
+        "Kubernetes",
+        "rollback"
+      ],
+      "entities": [
+        "Agent Harness",
+        "Container",
+        "Kubernetes",
+        "CI/CD Pipeline"
+      ],
+      "related_knowledge": [
+        "KB-INF-003",
+        "KB-OPS-003"
+      ],
+      "source_references": [
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "d16d40d7da15d4b195657db7bbaa89973312c428c6827320afbc0b3551c7e999"
+    },
+    {
+      "knowledge_id": "KB-INF-003",
+      "title": "AgentOS CI/CD",
+      "description": "Documented pipeline stages and automation for agent releases.",
+      "file_path": "09-infrastructure/cicd.md",
+      "category": "infrastructure",
+      "tags": [
+        "CI-CD",
+        "tests",
+        "security",
+        "packaging"
+      ],
+      "entities": [
+        "CI/CD Pipeline",
+        "Agent Definition",
+        "Quality Gate",
+        "Deployment"
+      ],
+      "related_knowledge": [
+        "KB-INF-002",
+        "KB-TST-001"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/User Journey Map.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "5ae4a9e8be622b24e387ecea8fe5f091edf428e7522cc3d395bba16bce638a4b"
+    },
+    {
+      "knowledge_id": "KB-INT-001",
+      "title": "AgentOS Integration Patterns",
+      "description": "MCP, REST, A2A, model gateway, database, storage, and event integration patterns.",
+      "file_path": "06-api-integrations/integration-patterns.md",
+      "category": "api-integrations",
+      "tags": [
+        "MCP",
+        "A2A",
+        "REST",
+        "LiteLLM"
+      ],
+      "entities": [
+        "MCP Gateway",
+        "Custom Tool",
+        "Model Gateway",
+        "External API",
+        "Database"
+      ],
+      "related_knowledge": [
+        "KB-API-001",
+        "KB-SEC-002"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx",
+        "docs/User-request-arch-version.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "a22856f99423686cfb245266c4dc15ba65562632e9682f6c727b93fe9a083c7d"
+    },
+    {
+      "knowledge_id": "KB-INT-002",
+      "title": "AgentOS External Systems",
+      "description": "External model, identity, tool, data, storage, and infrastructure systems.",
+      "file_path": "06-api-integrations/external-systems.md",
+      "category": "api-integrations",
+      "tags": [
+        "external-systems",
+        "integrations",
+        "dependencies"
+      ],
+      "entities": [
+        "LLM Provider",
+        "Identity Provider",
+        "MCP Tool",
+        "Enterprise Database",
+        "Object Storage"
+      ],
+      "related_knowledge": [
+        "KB-INT-001",
+        "KB-APP-002"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Executive Summary.docx",
+        "docs/User Journey Map.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "560434b3daffb995064fa03719bb2ff00a40ee93d2c00e959bf370cfd3236e9e"
+    },
+    {
+      "knowledge_id": "KB-MOD-001",
+      "title": "Agent Runtime and Workflow Engine",
+      "description": "Runtime orchestration, state, model calls, tool calls, and durable execution.",
+      "file_path": "04-modules/runtime-engine.md",
+      "category": "modules",
+      "tags": [
+        "runtime",
+        "workflow",
+        "LangGraph",
+        "Temporal"
+      ],
+      "entities": [
+        "Agent Runtime",
+        "Workflow Engine",
+        "Context Manager",
+        "Task Scheduler"
+      ],
+      "related_knowledge": [
+        "KB-ARCH-002",
+        "KB-ARCH-003"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "c5ed4369d8fad283f6181d55c0af33883ec3cd874b274e5d444f9ae5fda8d7ca"
+    },
+    {
+      "knowledge_id": "KB-MOD-002",
+      "title": "Model Gateway",
+      "description": "Provider-neutral model routing, virtual credentials, usage, and guardrails.",
+      "file_path": "04-modules/model-gateway.md",
+      "category": "modules",
+      "tags": [
+        "LiteLLM",
+        "model-routing",
+        "providers",
+        "cost"
+      ],
+      "entities": [
+        "LiteLLM",
+        "Model Provider",
+        "Virtual Key",
+        "Model Catalog"
+      ],
+      "related_knowledge": [
+        "KB-APP-002",
+        "KB-OPS-001"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/Executive Summary.docx",
+        "docs/Arch1.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "f7e4126d4a102586b08193c99f645af1115604f153bf337fd8964f96547d044e"
+    },
+    {
+      "knowledge_id": "KB-MOD-003",
+      "title": "Retrieval and Memory",
+      "description": "Short-term context, vector memory, ingestion, indexing, and retrieval.",
+      "file_path": "04-modules/retrieval-and-memory.md",
+      "category": "modules",
+      "tags": [
+        "RAG",
+        "memory",
+        "vector-search",
+        "embeddings"
+      ],
+      "entities": [
+        "Context Manager",
+        "Ingestion Pipeline",
+        "Vector Store",
+        "Retrieval Engine"
+      ],
+      "related_knowledge": [
+        "KB-DATA-001",
+        "KB-ARCH-003"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "78d468eb27011f873edf5eea25b4ca985aa16fe42ca9661d6c5c6271779f68e6"
+    },
+    {
+      "knowledge_id": "KB-MOD-004",
+      "title": "Tool and Integration Layer",
+      "description": "MCP, custom REST tools, schemas, credentials, authorization, and tracing.",
+      "file_path": "04-modules/tool-and-integration.md",
+      "category": "modules",
+      "tags": [
+        "MCP",
+        "tools",
+        "REST",
+        "A2A"
+      ],
+      "entities": [
+        "Tool Registry",
+        "MCP Client",
+        "Custom Tool",
+        "External API",
+        "Tool Executor"
+      ],
+      "related_knowledge": [
+        "KB-INT-001",
+        "KB-SEC-002"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "a5116ef0cf82de4c3a2523a4723a518110e54eceffaf3e271018b0d06b9978da"
+    },
+    {
+      "knowledge_id": "KB-OPS-001",
+      "title": "AgentOS Monitoring",
+      "description": "Distributed tracing, metrics, logs, evaluation, and operational dashboards.",
+      "file_path": "11-operations/monitoring.md",
+      "category": "operations",
+      "tags": [
+        "monitoring",
+        "tracing",
+        "metrics",
+        "logs"
+      ],
+      "entities": [
+        "Trace",
+        "Span",
+        "Metric",
+        "Dashboard",
+        "Evaluation Score"
+      ],
+      "related_knowledge": [
+        "KB-OPS-002",
+        "KB-OPS-003",
+        "KB-ARCH-003"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User-request-arch-version.png",
+        "docs/Executive Summary.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "b2fe3b3f9f980c988e7af9c8dfbba990aac8bde0dd61c2d30b48c51acd779674"
+    },
+    {
+      "knowledge_id": "KB-OPS-002",
+      "title": "AgentOS Troubleshooting",
+      "description": "Failure investigation using traces, logs, retries, state, and policy events.",
+      "file_path": "11-operations/troubleshooting.md",
+      "category": "operations",
+      "tags": [
+        "troubleshooting",
+        "traces",
+        "failures",
+        "audit"
+      ],
+      "entities": [
+        "Trace",
+        "Request",
+        "Agent Runtime",
+        "Tool",
+        "Policy Event"
+      ],
+      "related_knowledge": [
+        "KB-OPS-001",
+        "KB-DEV-003"
+      ],
+      "source_references": [
+        "docs/Security & Compliance Policy.docx",
+        "docs/User Journey Map.docx",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "5a259d887aa81986ddb4a7df17a68ed1168dcfc3d1d4c54299251195f8daedb7"
+    },
+    {
+      "knowledge_id": "KB-OPS-003",
+      "title": "AgentOS Operational Procedures",
+      "description": "Deploy, monitor, roll back, recover, and review AgentOS operations.",
+      "file_path": "11-operations/operational-procedures.md",
+      "category": "operations",
+      "tags": [
+        "operations",
+        "rollback",
+        "recovery",
+        "backup"
+      ],
+      "entities": [
+        "Agent Version",
+        "Kubernetes",
+        "Trace",
+        "Policy",
+        "Human Reviewer"
+      ],
+      "related_knowledge": [
+        "KB-INF-002",
+        "KB-OPS-001",
+        "KB-OPS-002"
+      ],
+      "source_references": [
+        "docs/Lean Business Canvas.docx",
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "bf403aad31b18a7a0e5bf8c34950a8fcfff98fb3c72c956656e17dd732302fd4"
+    },
+    {
+      "knowledge_id": "KB-REL-001",
+      "title": "AgentOS Dependency Map",
+      "description": "Documented component, integration, and infrastructure dependencies.",
+      "file_path": "12-relationships/dependency-map.md",
+      "category": "relationships",
+      "tags": [
+        "dependencies",
+        "relationships",
+        "architecture"
+      ],
+      "entities": [
+        "Agent Runtime",
+        "Model Gateway",
+        "Retrieval Engine",
+        "Policy Engine",
+        "Tool Executor"
+      ],
+      "related_knowledge": [
+        "KB-ARCH-002",
+        "KB-INT-001"
+      ],
+      "source_references": [
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "5c36f75ae2e16b14ba95978195c79c7090e015ead352ec1789bf7e816cb22ffc"
+    },
+    {
+      "knowledge_id": "KB-REL-002",
+      "title": "AgentOS Knowledge Map",
+      "description": "Human-readable navigation across application, architecture, business, security, data, testing, and operations knowledge.",
+      "file_path": "12-relationships/knowledge-map.md",
+      "category": "relationships",
+      "tags": [
+        "knowledge-map",
+        "navigation",
+        "relationships"
+      ],
+      "entities": [
+        "AgentOS",
+        "Agent Runtime",
+        "Policy Engine",
+        "Model Gateway",
+        "Retrieval Engine",
+        "Observability"
+      ],
+      "related_knowledge": [
+        "KB-REL-001",
+        "KB-APP-001",
+        "KB-ARCH-001"
+      ],
+      "source_references": [
+        "docs/Executive Summary.docx",
+        "docs/Arch1.png",
+        "docs/User-request-arch-version.png",
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "4a8e672bdcec4ee028e0f9ccf3b92d3c4befe928e8f5611f5841f261fe6aa141"
+    },
+    {
+      "knowledge_id": "KB-SEC-001",
+      "title": "AgentOS Authentication",
+      "description": "Documented authentication requirements for users and agent-facing APIs.",
+      "file_path": "07-security/authentication.md",
+      "category": "security",
+      "tags": [
+        "authentication",
+        "JWT",
+        "OIDC",
+        "OAuth"
+      ],
+      "entities": [
+        "User",
+        "Agent API",
+        "Identity Provider",
+        "API Gateway"
+      ],
+      "related_knowledge": [
+        "KB-SEC-002",
+        "KB-SEC-003"
+      ],
+      "source_references": [
+        "docs/Security & Compliance Policy.docx",
+        "docs/User Journey Map.docx",
+        "docs/Lean Business Canvas.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "e8c1ed78b9d74fe3ba19943481b64000161b6c3e691ceab50b7479a2d325fe81"
+    },
+    {
+      "knowledge_id": "KB-SEC-002",
+      "title": "AgentOS Authorization",
+      "description": "Role, scope, tenant, tool, data, and action authorization requirements.",
+      "file_path": "07-security/authorization.md",
+      "category": "security",
+      "tags": [
+        "authorization",
+        "RBAC",
+        "IAM",
+        "tenant-isolation"
+      ],
+      "entities": [
+        "User Role",
+        "Agent",
+        "Tool",
+        "Tenant",
+        "Policy Engine"
+      ],
+      "related_knowledge": [
+        "KB-SEC-001",
+        "KB-SEC-003"
+      ],
+      "source_references": [
+        "docs/Security & Compliance Policy.docx",
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "b8530751f3472de4c6520c25aad0e7e4143ea54196fbf4cb90f36d7fa7f3a642"
+    },
+    {
+      "knowledge_id": "KB-SEC-003",
+      "title": "AgentOS Security Controls",
+      "description": "Runtime guardrails, I/O validation, prompt defenses, PII controls, and isolation.",
+      "file_path": "07-security/security-controls.md",
+      "category": "security",
+      "tags": [
+        "guardrails",
+        "prompt-injection",
+        "PII",
+        "I/O-validation"
+      ],
+      "entities": [
+        "Policy Engine",
+        "Guardrail",
+        "Model Output",
+        "Tool Call",
+        "Human Reviewer"
+      ],
+      "related_knowledge": [
+        "KB-SEC-001",
+        "KB-SEC-002",
+        "KB-SEC-004"
+      ],
+      "source_references": [
+        "docs/Security & Compliance Policy.docx",
+        "docs/Executive Summary.docx",
+        "docs/User Journey Map.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "d4b0c4b4dd8ede17a2e45bf3b05d336054bbe6b47b9cc3768d4aee2f35c59871"
+    },
+    {
+      "knowledge_id": "KB-SEC-004",
+      "title": "AgentOS Compliance and Privacy",
+      "description": "Documented compliance aspirations and privacy controls.",
+      "file_path": "07-security/compliance.md",
+      "category": "security",
+      "tags": [
+        "GDPR",
+        "SOC2",
+        "PCI",
+        "privacy"
+      ],
+      "entities": [
+        "Compliance Policy",
+        "Audit Log",
+        "Customer Data",
+        "PII"
+      ],
+      "related_knowledge": [
+        "KB-SEC-003",
+        "KB-DATA-003"
+      ],
+      "source_references": [
+        "docs/Security & Compliance Policy.docx",
+        "docs/Executive Summary.docx",
+        "docs/Lean Business Canvas.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "c95e24b79069c25aa71bc3f9149bfe2f1ead7d8c5bd281527dc9463f68b7464c"
+    },
+    {
+      "knowledge_id": "KB-TST-001",
+      "title": "AgentOS Testing Strategy",
+      "description": "Functional, integration, evaluation, regression, security, and observability testing.",
+      "file_path": "10-testing/testing-strategy.md",
+      "category": "testing",
+      "tags": [
+        "testing",
+        "evaluation",
+        "regression",
+        "quality"
+      ],
+      "entities": [
+        "Agent",
+        "Workflow",
+        "Golden Dataset",
+        "Quality Gate"
+      ],
+      "related_knowledge": [
+        "KB-TST-002",
+        "KB-TST-003",
+        "KB-INF-003"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/Lean Business Canvas.docx",
+        "docs/Arch1.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "893765a26c63a47e430ce19a64cd67afdfee2292e858ace5ef0a87b2380d0932"
+    },
+    {
+      "knowledge_id": "KB-TST-002",
+      "title": "AgentOS Test Scenarios",
+      "description": "Concrete acceptance-oriented scenarios derived from requirements and journeys.",
+      "file_path": "10-testing/test-scenarios.md",
+      "category": "testing",
+      "tags": [
+        "test-scenarios",
+        "acceptance",
+        "security"
+      ],
+      "entities": [
+        "Agent",
+        "Tool",
+        "Memory",
+        "Model Gateway",
+        "Policy Engine"
+      ],
+      "related_knowledge": [
+        "KB-TST-001",
+        "KB-BUS-002"
+      ],
+      "source_references": [
+        "docs/Product Requirement Document (PRD).docx",
+        "docs/User Journey Map.docx",
+        "docs/Security & Compliance Policy.docx"
+      ],
+      "classification": "requires-review",
+      "content_hash": "2b4925b52bd3dd3b200542edd8f7462943c492530ea0dc634d2e6eb58f78db55"
+    },
+    {
+      "knowledge_id": "KB-TST-003",
+      "title": "AgentOS Quality Gates",
+      "description": "Blocking release conditions and quality dimensions identified in sources.",
+      "file_path": "10-testing/quality-gates.md",
+      "category": "testing",
+      "tags": [
+        "quality-gate",
+        "release",
+        "evaluation"
+      ],
+      "entities": [
+        "Agent Version",
+        "Quality Gate",
+        "Evaluation Dataset"
+      ],
+      "related_knowledge": [
+        "KB-TST-001",
+        "KB-TST-002"
+      ],
+      "source_references": [
+        "docs/Lean Business Canvas.docx",
+        "docs/User Journey Map.docx",
+        "docs/Arch1.png"
+      ],
+      "classification": "requires-review",
+      "content_hash": "caae5181cd49d38044d50ef5f327c9d438bf3f3126d68efab512fbb05593621a"
+    },
+    {
+      "knowledge_id": "KB-VAL-001",
+      "title": "Knowledge Base Coverage Report",
+      "description": "Source and knowledge category coverage summary.",
+      "file_path": "14-validation/coverage-report.md",
+      "category": "validation",
+      "tags": [
+        "coverage",
+        "sources",
+        "knowledge-base"
+      ],
+      "entities": [
+        "Source Document",
+        "Knowledge Record"
+      ],
+      "related_knowledge": [
+        "KB-VAL-002",
+        "KB-VAL-003",
+        "KB-VAL-004"
+      ],
+      "source_references": [],
+      "classification": "unclassified",
+      "content_hash": "cc5a0486516a7b1162b8607e7f01e3768469a4ad901fb9d2e892f078fd414108"
+    },
+    {
+      "knowledge_id": "KB-VAL-002",
+      "title": "Knowledge Gaps",
+      "description": "Unsupported or missing knowledge areas in the source set.",
+      "file_path": "14-validation/knowledge-gaps.md",
+      "category": "validation",
+      "tags": [
+        "gaps",
+        "missing-knowledge",
+        "open-questions"
+      ],
+      "entities": [
+        "Data Schema",
+        "API Contract",
+        "Test Threshold",
+        "Recovery Objective"
+      ],
+      "related_knowledge": [
+        "KB-VAL-001",
+        "KB-VAL-004"
+      ],
+      "source_references": [],
+      "classification": "unclassified",
+      "content_hash": "1051ee5e39a50ac234d2e077711cb4b63ed397f09c1c1ad91cfab340b079309a"
+    },
+    {
+      "knowledge_id": "KB-VAL-003",
+      "title": "Knowledge Conflicts and Ambiguities",
+      "description": "Source overlaps, estimate differences, and claim ambiguities.",
+      "file_path": "14-validation/conflicts.md",
+      "category": "validation",
+      "tags": [
+        "conflicts",
+        "ambiguity",
+        "source-review"
+      ],
+      "entities": [
+        "Executive Summary",
+        "Cost Model",
+        "Compliance Claim"
+      ],
+      "related_knowledge": [
+        "KB-VAL-001",
+        "KB-VAL-004"
+      ],
+      "source_references": [],
+      "classification": "requires-review",
+      "content_hash": "5b3d3f1290a51b0f9089cedaea63557df61adcfb9ea620ec970c90980162ba5d"
+    },
+    {
+      "knowledge_id": "KB-VAL-004",
+      "title": "Knowledge Base Validation Report",
+      "description": "Deterministic Stage 6 validation results.",
+      "file_path": "14-validation/validation-report.md",
+      "category": "validation",
+      "tags": [
+        "validation",
+        "JSON",
+        "Markdown",
+        "hashes"
+      ],
+      "entities": [
+        "Validator",
+        "Source Inventory",
+        "Knowledge Index"
+      ],
+      "related_knowledge": [
+        "KB-VAL-001",
+        "KB-VAL-002",
+        "KB-VAL-003"
+      ],
+      "source_references": [],
+      "classification": "unclassified",
+      "content_hash": "bc82674112224201ea82f839ebeb64fc8fb09cbb0dbdf052595e5ddfc5249a5f"
+    },
+    {
+      "knowledge_id": "KB-VAL-005",
+      "title": "Incremental Knowledge Maintenance",
+      "description": "Procedure for processing changed, added, deleted, or unchanged source documents.",
+      "file_path": "14-validation/incremental-maintenance.md",
+      "category": "validation",
+      "tags": [
+        "maintenance",
+        "incremental",
+        "source-hash",
+        "stale"
+      ],
+      "entities": [
+        "Source Document",
+        "Knowledge Record",
+        "Relationship",
+        "Knowledge Index"
+      ],
+      "related_knowledge": [
+        "KB-GOV-002",
+        "KB-VAL-004",
+        "KB-VAL-006"
+      ],
+      "source_references": [],
+      "classification": "unclassified",
+      "content_hash": "0418bd92b15572f11796c9603dba67e706bb72374a2dd848c05abb7e11740402"
+    },
+    {
+      "knowledge_id": "KB-VAL-006",
+      "title": "Knowledge Base Change Report",
+      "description": "Template for subsequent source and knowledge change tracking.",
+      "file_path": "14-validation/change-report.md",
+      "category": "validation",
+      "tags": [
+        "change-report",
+        "incremental",
+        "stale"
+      ],
+      "entities": [
+        "New Source",
+        "Modified Source",
+        "Deleted Source",
+        "Unchanged Source",
+        "Affected Knowledge"
+      ],
+      "related_knowledge": [
+        "KB-VAL-005",
+        "KB-GOV-002"
+      ],
+      "source_references": [],
+      "classification": "unclassified",
+      "content_hash": "b52c5e0d05b25ceaf962d826ae506defb4a3fc7ced5fcda343b335926a80dc2a"
+    }
+  ]
+}

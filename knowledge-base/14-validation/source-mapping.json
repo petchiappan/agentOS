@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "stage": "2-classification-and-proposed-structure",
+  "generated_at": "2026-12-13T11:49:44.053+05:30",
+  "source_directory": "./docs",
+  "target_directory": "./knowledge-base",
+  "classification_basis": [
+    "Primary subject matter",
+    "Extractable knowledge type",
+    "Relevant application module",
+    "Supported relationship evidence",
+    "Source confidence",
+    "Security and sensitivity flags"
+  ],
+  "knowledge_type_definitions": {
+    "declarative": "Describes what an application concept, component, entity, or requirement is.",
+    "procedural": "Describes how an actor or system performs a process.",
+    "relational": "Describes connections among modules, entities, systems, or data.",
+    "constraint": "Describes a mandatory, prohibited, conditional, or validating requirement.",
+    "decision": "Describes why or on what basis an approach was selected.",
+    "contextual": "Describes scope, applicability, assumptions, or scenario context."
+  },
+  "claim_confidence_definitions": {
+    "documented": "Explicitly stated in a source.",
+    "estimate": "A numerical projection, scenario, benchmark, or financial estimate requiring validation.",
+    "recommendation": "A suggested practice or future behavior, not confirmed as implemented.",
+    "aspirational": "A stated objective or compliance posture that is not evidence of certification or implementation.",
+    "inferred": "A relationship or interpretation not explicit in the source; excluded from promoted relationship records until verified."
+  },
+  "source_mappings": [
+    {
+      "source_id": "DOC-001",
+      "primary_category": "02-architecture",
+      "secondary_categories": [
+        "01-application",
+        "04-modules",
+        "07-security",
+        "09-infrastructure",
+        "10-testing",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-ARCH-system-architecture",
+        "KB-ARCH-component-architecture",
+        "KB-ARCH-data-flow",
+        "KB-INF-deployment-infrastructure",
+        "KB-SEC-runtime-safety",
+        "KB-OPS-observability"
+      ],
+      "planned_entity_types": [
+        "component",
+        "service",
+        "layer",
+        "external-system",
+        "data-store",
+        "infrastructure"
+      ],
+      "extraction_mode": "visual-text",
+      "confidence": "documented",
+      "notes": "Supports architecture and module relationships. Human review of small labels may be required before promotion."
+    },
+    {
+      "source_id": "DOC-002",
+      "primary_category": "03-business-domain",
+      "secondary_categories": [
+        "01-application",
+        "09-infrastructure",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-BUS-cost-model",
+        "KB-BUS-roi-scenarios",
+        "KB-OPS-token-cost-observability"
+      ],
+      "planned_entity_types": [
+        "calculation",
+        "scenario",
+        "metric",
+        "cost",
+        "benefit"
+      ],
+      "extraction_mode": "text",
+      "confidence": "estimate",
+      "notes": "Every financial value must retain scenario assumptions and must not be represented as a validated forecast."
+    },
+    {
+      "source_id": "DOC-003",
+      "primary_category": "01-application",
+      "secondary_categories": [
+        "02-architecture",
+        "03-business-domain",
+        "07-security",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-APP-overview",
+        "KB-APP-target-audience",
+        "KB-APP-competitive-position",
+        "KB-ARCH-platform-boundaries",
+        "KB-BUS-value-proposition",
+        "KB-SEC-security-posture"
+      ],
+      "planned_entity_types": [
+        "application",
+        "user-role",
+        "module",
+        "external-system",
+        "policy",
+        "metric"
+      ],
+      "extraction_mode": "text",
+      "confidence": "documented",
+      "notes": "Some compliance and vendor examples are aspirational or external references and require explicit claim classification."
+    },
+    {
+      "source_id": "DOC-004",
+      "primary_category": "03-business-domain",
+      "secondary_categories": [
+        "01-application",
+        "02-architecture",
+        "07-security",
+        "08-development",
+        "09-infrastructure",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-BUS-lean-canvas",
+        "KB-BUS-admin-user-journey",
+        "KB-BUS-end-user-journey",
+        "KB-BUS-cost-structure",
+        "KB-BUS-risk-profile",
+        "KB-SEC-guardrail-journey"
+      ],
+      "planned_entity_types": [
+        "business-entity",
+        "customer-segment",
+        "workflow",
+        "user-role",
+        "risk",
+        "channel",
+        "metric"
+      ],
+      "extraction_mode": "text",
+      "confidence": "documented",
+      "notes": "Overlaps DOC-003 and DOC-005. Preserve unique information and identify duplicates rather than merging silently."
+    },
+    {
+      "source_id": "DOC-005",
+      "primary_category": "01-application",
+      "secondary_categories": [
+        "02-architecture",
+        "03-business-domain",
+        "07-security",
+        "10-testing"
+      ],
+      "planned_records": [
+        "KB-APP-executive-overview",
+        "KB-APP-target-users",
+        "KB-APP-key-features",
+        "KB-BUS-go-to-market",
+        "KB-APP-kpis"
+      ],
+      "planned_entity_types": [
+        "application",
+        "user-role",
+        "feature",
+        "competitor",
+        "metric",
+        "business-model"
+      ],
+      "extraction_mode": "text",
+      "confidence": "documented",
+      "notes": "Potential alternate or revised executive summary. Human review should determine supersession or retention."
+    },
+    {
+      "source_id": "DOC-006",
+      "primary_category": "01-application",
+      "secondary_categories": [
+        "02-architecture",
+        "03-business-domain",
+        "04-modules",
+        "05-data",
+        "06-api-integrations",
+        "07-security",
+        "08-development",
+        "10-testing",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-APP-product-overview",
+        "KB-REQ-core-features",
+        "KB-REQ-agent-definition",
+        "KB-REQ-orchestration",
+        "KB-REQ-failure-handling",
+        "KB-REQ-model-gateway",
+        "KB-REQ-tool-integration",
+        "KB-REQ-memory-retrieval",
+        "KB-REQ-observability",
+        "KB-TST-acceptance-criteria"
+      ],
+      "planned_entity_types": [
+        "feature",
+        "module",
+        "workflow",
+        "api",
+        "data-store",
+        "tool",
+        "requirement",
+        "test-case",
+        "policy"
+      ],
+      "extraction_mode": "text",
+      "confidence": "documented",
+      "notes": "Contains explicit acceptance criteria and mandatory failure-handling behavior. Preserve must, should, optional, and acceptance distinctions."
+    },
+    {
+      "source_id": "DOC-007",
+      "primary_category": "07-security",
+      "secondary_categories": [
+        "01-application",
+        "02-architecture",
+        "06-api-integrations",
+        "05-data",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-SEC-data-protection",
+        "KB-SEC-authentication",
+        "KB-SEC-runtime-policy",
+        "KB-SEC-tool-output-validation",
+        "KB-SEC-human-in-the-loop",
+        "KB-SEC-audit-observability",
+        "KB-SEC-compliance"
+      ],
+      "planned_entity_types": [
+        "security-policy",
+        "access-control",
+        "identity",
+        "role",
+        "permission",
+        "data-class",
+        "guardrail",
+        "audit-record"
+      ],
+      "extraction_mode": "text",
+      "confidence": "documented",
+      "notes": "Restricted-handling source. Compliance statements remain aspirational until independently verified."
+    },
+    {
+      "source_id": "DOC-008",
+      "primary_category": "03-business-domain",
+      "secondary_categories": [
+        "01-application",
+        "02-architecture",
+        "04-modules",
+        "06-api-integrations",
+        "07-security",
+        "10-testing",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-WORK-admin-agent-builder",
+        "KB-WORK-end-user-request",
+        "KB-WORK-agent-perception-reasoning",
+        "KB-WORK-tool-observation-loop",
+        "KB-WORK-post-run-observability",
+        "KB-SEC-authentication-routing"
+      ],
+      "planned_entity_types": [
+        "workflow",
+        "user-role",
+        "state",
+        "api",
+        "tool",
+        "trace",
+        "test-case"
+      ],
+      "extraction_mode": "text",
+      "confidence": "documented",
+      "notes": "Supports procedural and state-transition knowledge with strong relationships to runtime and security records."
+    },
+    {
+      "source_id": "DOC-009",
+      "primary_category": "02-architecture",
+      "secondary_categories": [
+        "01-application",
+        "04-modules",
+        "05-data",
+        "06-api-integrations",
+        "07-security",
+        "09-infrastructure",
+        "11-operations"
+      ],
+      "planned_records": [
+        "KB-ARCH-end-to-end-flow",
+        "KB-ARCH-control-runtime-plane",
+        "KB-ARCH-registry-and-config",
+        "KB-ARCH-request-routing",
+        "KB-ARCH-retrieval-knowledge",
+        "KB-ARCH-infrastructure-deployment"
+      ],
+      "planned_entity_types": [
+        "component",
+        "layer",
+        "workflow",
+        "registry",
+        "gateway",
+        "data-store",
+        "external-system",
+        "identity"
+      ],
+      "extraction_mode": "visual-text",
+      "confidence": "documented",
+      "notes": "Supports end-to-end runtime and deployment relationships. Small labels should be cross-checked against text sources."
+    }
+  ],
+  "category_plan": [
+    {
+      "path": "knowledge-base/00-governance/",
+      "status": "create",
+      "basis": "Governance and source interpretation requirements apply across the knowledge base."
+    },
+    {
+      "path": "knowledge-base/01-application/",
+      "status": "create",
+      "basis": "Supported by executive summaries and the PRD."
+    },
+    {
+      "path": "knowledge-base/02-architecture/",
+      "status": "create",
+      "basis": "Strongly supported by two architecture diagrams and product requirements."
+    },
+    {
+      "path": "knowledge-base/03-business-domain/",
+      "status": "create",
+      "basis": "Supported by business canvas, journeys, cost scenarios, and finance model."
+    },
+    {
+      "path": "knowledge-base/04-modules/",
+      "status": "create",
+      "basis": "Supported module descriptions can be separated into coherent module records."
+    },
+    {
+      "path": "knowledge-base/05-data/",
+      "status": "minimal",
+      "basis": "Postgres, PGVector, memory, and data-protection concepts are documented, but detailed schemas are not."
+    },
+    {
+      "path": "knowledge-base/06-api-integrations/",
+      "status": "create",
+      "basis": "MCP, REST/API, LiteLLM, S3, databases, Cognito/OAuth, and external tools are identified."
+    },
+    {
+      "path": "knowledge-base/07-security/",
+      "status": "create",
+      "basis": "A dedicated Security & Compliance Policy provides substantial source coverage."
+    },
+    {
+      "path": "knowledge-base/08-development/",
+      "status": "minimal",
+      "basis": "Coding standards and detailed package dependencies are not present; only declarative specs and CI/CD concepts are supported."
+    },
+    {
+      "path": "knowledge-base/09-infrastructure/",
+      "status": "create",
+      "basis": "Kubernetes, CI/CD, cloud, environment, container, storage, and deployment concepts are documented."
+    },
+    {
+      "path": "knowledge-base/10-testing/",
+      "status": "minimal",
+      "basis": "Acceptance, evaluation, and guardrail test concepts exist, but no detailed test suite or quality gate document is present."
+    },
+    {
+      "path": "knowledge-base/11-operations/",
+      "status": "create",
+      "basis": "Observability, tracing, metrics, monitoring, failure handling, and human review concepts are supported."
+    },
+    {
+      "path": "knowledge-base/12-relationships/",
+      "status": "defer-to-extraction",
+      "basis": "Entity and relationship catalogs require extraction and explicit evidence."
+    },
+    {
+      "path": "knowledge-base/13-retrieval/",
+      "status": "defer-to-extraction",
+      "basis": "Machine-readable indexes require stable knowledge IDs and generated knowledge records."
+    },
+    {
+      "path": "knowledge-base/14-validation/",
+      "status": "create",
+      "basis": "Inventory, mappings, coverage, gaps, conflicts, and validation evidence are Stage 1 and Stage 2 artifacts."
+    }
+  ],
+  "cross_source_consistency_findings": [
+    {
+      "finding": "DOC-003, DOC-004, and DOC-005 overlap substantially but are not exact duplicates.",
+      "classification": "documented-overlap",
+      "resolution": "Preserve each source, extract unique facts, and mark the revision relationship for human verification."
+    },
+    {
+      "finding": "Cost and ROI values vary by scenario and scale.",
+      "classification": "contextual-estimates",
+      "resolution": "Keep scenario, assumptions, and source together. Do not replace estimates with one normalized value."
+    },
+    {
+      "finding": "Compliance and governance capabilities are described as design goals or intended controls.",
+      "classification": "aspirational",
+      "resolution": "Do not state that AgentOS is SOC2-certified, GDPR-compliant, or PCI-compliant without verified runtime evidence."
+    },
+    {
+      "finding": "Architecture diagrams and textual requirements use some overlapping component names with potentially different granularity.",
+      "classification": "terminology-review",
+      "resolution": "Normalize names only with provenance and maintain aliases when terminology differs."
+    }
+  ],
+  "stage_2_outcomes": [
+    "Source documents classified into planned knowledge categories.",
+    "Source-to-category mapping proposed for all 9 documents.",
+    "Planned entity types and relationship evidence classes identified.",
+    "Category status set for create, minimal, or extraction-dependent.",
+    "Claim handling and inference rules established.",
+    "No source documentation or application source code modified."
+  ],
+  "stage_2_validation": {
+    "source_inventory_json_valid": true,
+    "all_source_hashes_verified": true,
+    "knowledge_extraction_started": false,
+    "unsupported_claims_added": false
+  }
+}
